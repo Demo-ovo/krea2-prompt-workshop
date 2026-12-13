@@ -35,3 +35,5 @@
 
 ## 四、实测调参日志
 - **2026-12-12 · Round 05（`0.65` 夜景卧室 · 角色穿纯白泡泡袜）**：白袜呈`浅丁香紫`，内层深紫袜口颜色正常 → 判定为**环境光染色**而非 LoRA 抢夺色相：夜紫氛围 + `Detailer` 高光让白布整体偏冷紫。`0.65` 档下白织物需显式保白，或降到 `0.55` 用暖灯补回。
+- **2026-12-13 · 暗黑哥特血月石阶实测（本卡 **`1.00`** + `light 0.28` + `starcatgirl 0.85` + `masterpieces 0.30` + `Detailer 0.08` + 画风卡全 `Bypass`）**：
+  - **结果 ✅ 极度惊艳（暗黑重光影新甜点确立）**：配合重明暗对比词块（`deep obsidian-black shadows` / `volumetric shafts` / `scarlet-crimson backlight & cold silver-cyan rim`），**`AURORAL 1.00` 彻底引爆电影级重光影与湿石阶镜面反光**，且在**关掉所有画风卡 + 强化 `very deep, rich, heavily saturated midnight violet-purple`** 后，**深紫发色完全没有被洗浅**！证明 Round 01 洗色主要是 `si_(wooupp) 0.40` 叠 `AURORAL 1.00` 引起，暗黑大场景下单独拉满 `AURORAL 1.00` 安全且极具史诗感。

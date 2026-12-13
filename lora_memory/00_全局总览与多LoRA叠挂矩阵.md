@@ -60,6 +60,11 @@
 | **C-03** | **作者原版全开厚涂风（偏写实/半厚涂实验）** | `0.90` | `1.00` | `0.25` | `0.40` | `0.20` | `0.45` | `0.40` | 仅在想刻意测试画风强转写实/韩系厚涂时使用 |
 | **C-05** | **雨夜街头 / 户外裸足湿身（2D 主攻期主力）** | `0.80` | `0.70` | `0.30` | `0.35` | `0.12` | `Bypass` | `Bypass` | `2026-12-12` 蹲姿 / 站姿回眸 / 雨中漫步三张连测通过。**固定词块**：`barefoot` ×2（腿脚段开头 + 环句前）＋ `CHAR-OK-03` 环句 ＋ `CHAR-OK-07` 湿身水滴句 ＋ 手部指派。画布 `1152×1728`，脚背出筋骨线时 `Detailer` 降 `0.10`。**姿势池已验**：蹲（并腿/托腮）／走（雨中漫步，前脚建议悬空）／站（双手各有着落＋透明伞） |
 | **C-06** | **16:9 2.5D 电影 CG 近景防油发档（当前新主力）** | **`0.85`** | `0.55 ~ 0.65` *(暖金/白车降 `0.50~0.55`)* | **`0.22`** | `0.35` | **`0.08`** | `Bypass` | **`0.10 ~ 0.12`** *(油发/骨足即 `Bypass`)* | `2026-12-12` 电影 CG 路线定案（`1920×1080`，测 Seed 可 `1600×900`）：人物提 `0.85` 锁 2D 脸与粉金异瞳，`light` 撤 `0.22` + `Detailer` 压 `0.08` 治油发与骨感裸足，`si_(wooupp)` 严格 `<=0.12`（`>=0.20` 洗异瞳） |
+| **L-01** | **局部 2.5D 修腿·标准柔润平衡档（已验证 ✅）** | **`0.30`** *(解除 2D 刹车)* | `0.50` | `0.25` | `0.35` | `0.05~0.07` 或 `Bypass` | `Bypass` | `Bypass` + **`Famegrid 0.50`** | `2026-12-13` 第二轮实测通过（`Steps 16 / Denoise 0.50 / DifferentialDiffusion 1.00`）：更偏柔和 2.5D 平衡，适合想要腿部不过分写实的场景 |
+| **L-02** | **局部修腿/修脚·终定案黄金主力档（`2026-12-13` 用户实测拍板 ✅）** | **`Bypass`** | **`1.00`** | **`0.40`** | **`Bypass`** | **`0.08`** | `Bypass` | `Bypass` + **`Famegrid 0.83` + `nicegirls 0.30`** | **`2026-12-13` 用户截图终定案（以后修腿修脚统一按此套）**：配 `InpaintCropImproved`（`expand=12 / blend=8`）+ **`DifferentialDiffusion 0.35`**（无痕防重影甜点）+ 干爽丝绸光泽软糯肉感词（无雨环境绝不加水珠，`GP-BAD-18`） |
+| **F-02** | **局部修脸·微写实肤质 + 爆闪宝石瞳孔光泽档（`2026-12-13` 大场景 + 大脸特写双验毕业 ✅）** | **`0.68`** | **`0.65 ~ 0.75`** *(白昼/日落降 `0.50`)* | **`0.35`** | **`0.25`** | **`0.14`** | `Bypass` | `Bypass` + **`Famegrid 0.30` + `nicegirls 0.18`** | **`2026-12-13` `c32933fe.jpg`（大场景小脸 `expand=6/blend=6`）与 `d0115934.jpg`（大脸特写 `expand=8/blend=8`）双场景均一次毕业**！配 **`DifferentialDiffusion 0.35`** + **`Steps 18 / Denoise 0.42~0.44`**，微写实肤质与爆闪水润宝石瞳孔光泽极佳且绝不洗淡异瞳（若不翻瞳需用「原位保色增艳」词防混灰） |
+| **F-03** | **局部修脸·暗黑/赛博自发光宝石眼特化档（`2026-12-13` 新突破 ✅）** | **`0.72`** | **`0.90 ~ 0.95`** | **`0.75 ~ 1.00`** *(实测 `1.00` 极妙！)* | **`0.25`** | **`0.14`** | `Bypass` | `Bypass` + **`Famegrid 0.22` + `nicegirls 0.15`** | **`2026-12-13` `efa0d75f.jpg` 实测大惊喜**：局部只涂脸（不碰头发）时把 `light_krea2` 拉至 **`0.75 ~ 1.00`** + `Denoise 0.54~0.56` + 自发光眼词（`GP-OK-11`），瞬间洗出极强右粉左金异瞳自发光与电影感面部暗影光斑；适合所有暗黑/赛博/暗调奇幻场景 |
+| **L-03** | **局部修腿·极端写实探顶档（`expand=12 / blend=8` 后慎用上限）** | **`Bypass`** | `0.55 ~ 0.60` | `0.38 ~ 0.42` | `0.20` | `0.06 ~ 0.08` | `Bypass` | `Bypass` + **`Famegrid 0.85` + `nicegirls 0.35`** | `2026-12-13` `0da29751.jpg` 验证：`expand=12 / blend=8` 生效后，该档 + `Denoise 0.62~0.72` 写实度会略过头；日常修腿用上方 **`L-02`** 即可 |
 
 ### 🔧 多肢体排查权重优先级（`2026-12-12` 定案）
 单张偶发直接换 Seed；若连续多个 Seed 出现多手多腿，按以下顺序降权排查：
@@ -83,6 +88,9 @@
 | **GP-OK-06** | **丝滑黑洞吸积盘** | 太空巨物去油腻火云感 | `razor-clean pure pitch-black spherical void encircled by silky, smooth, ethereal laminar bands of luminous pale-gold and warm amber-cream light, with thin razor-sharp concentric gravitational lensing photon arcs` | `2026-12-12` 《星际穿越》`00022_`/`00027_` 实测治愈油腻火云 |
 | **GP-OK-07** | **单车极简车库净化** | 防杂车、主角车分裂与乱码灯牌 | `There is only one single sports car/supercar in this entire image` + 删除文字霓虹招牌改用纯建筑灯带与湿地面倒影 | `2026-12-12` 《速 3》《速 5》实测有效 |
 | **GP-OK-08** | **16:9 横屏全裸足大脸 & 贴窗看巨物几何** | 横屏兼顾大脸+裸足 / 贴窗巨物不穿帮 | 横屏全裸足用**横向斜倚/侧坐引擎盖**替代直立全身；贴窗看巨物用**水平机位纯侧脸贴窗**（要双异瞳则改自然回眸，不强求二者兼得） | `2026-12-12` 《星际穿越 `00027_`》与《速 5 `00041_`》定案 |
+| **GP-OK-09** | **局部修腿·高真实水润光泽词块（`L-02` 专用）** | 局修腿部去 2D 黑线、拉强高光光泽与柔润肉感 | `Hyper-refined photorealistic 3A cinematic skin rendering with zero 2D outlines and rich true-to-life volumetric anatomy: supple, plump, silky-smooth hydrated creamy pale skin with a luminous glossy dewy sheen and crisp bright specular highlights gliding smoothly along the upper curves of her thighs, rounded knees, and shins like radiant hydrated satin, rich translucent subsurface scattering with warm rosy undertones at her knees, ankle joints, heels, and rounded toes, remaining plump and softly cushioned without harsh bony tendons, dry roughness, or enlarged pores` | **`2026-12-13` 实测通过**（配 `L-02`）。局部精修严禁塞入整图全场景词（脸/发/远景），只写遮罩内腿脚、环饰与接触面反光/阴影，并去掉 `anime-stylized` |
+| **GP-OK-10** | **鸭子坐（`wariza` / W-sitting）· 零走光坐姿模板** | 坐姿展示双腿与鞋袜/裸足，同时物理封死大腿下走光缝隙 | `Sitting gracefully in a classic anime wariza (W-sitting) pose facing three-quarters toward the camera: her seat rests flat down directly between her folded lower legs, her two knees bend sharply and stay neatly close together in front of her, while both of her lower legs and feet fold cleanly outward to opposite sides beside her hips forming a clear symmetrical W-shape` | **`2026-12-13` 赛博雨夜高空天桥一次毕业（用户评「非常美」）**：彻底避开 `GP-BAD-16` 侧坐抱腿缝隙问题，正面 3/4 视角自然展示双层袜/裸足与右大腿单环 |
+| **GP-OK-11** | **暗黑/赛博自发光宝石眼词块（`F-03` 专用）** | 暗景中让双瞳由内向外发光、拉爆粉金异瞳对比度 | `Dramatic cool dim nocturnal shadows fall across her face ... brightly self-luminous bioluminescent gemstone eyes glowing intensely from within: her right eye radiates intense glowing electric rose-pink luminescence like a lit ruby-pink crystal, casting a delicate soft rose-pink light bloom onto her right lower eyelid and lashes; her left eye blazes with intense glowing pure electric golden-yellow luminescence like a lit sunlit gold gemstone, casting a delicate warm golden light bloom onto her left lower eyelid and lashes. Both luminous glowing eyes retain crisp deep dark pupils, intricate radiant crystalline iris rings, mirror-bright glossy wet cornea sheen, and crisp pure white starry catchlights` | **`2026-12-13` `efa0d75f.jpg` 配 `light_krea2 1.00` 实测极妙**：彻底把偏橘粉左眼拉成耀眼电光金黄，且双瞳保持通透结晶层理不糊成白灯泡 |
 
 ### ❌ 全局实测翻车的通用黑名单（跨人物禁写）
 | 编号 | 类别 | 想表达的意图 | ❌ 翻车写法 | 💥 翻车现象 | ✅ 正确替代写法 |
@@ -98,6 +106,13 @@
 | **GP-BAD-09** | 强彩色主光直照面部 / 瞳孔彩色反光 | 霓虹或日落氛围里强调瞳孔反光 | 瞳孔写彩色霓虹反光，或让粉红/橙红强光直照面部 | 把暖金左瞳或玫瑰粉右瞳染偏同化，异瞳不分明 | 强色光仅作背景与 `rim lighting`，面部用 `clean soft neutral light` 或 `soft moody cool shadows`，瞳孔只留 `crisp white catchlights`（`GP-OK-04`） |
 | **GP-BAD-10** | 太空黑洞吸积盘油腻化 | 写黑洞金色吸积盘 | 使用 `molten-gold` / `fiery` 形容吸积盘 | 渲染成油腻粘稠的熔岩火云，失真且塑料感重 | 改用 `GP-OK-06`（`silky, smooth, ethereal laminar bands of luminous pale-gold and warm amber-cream light`） |
 | **GP-BAD-11** | 车库/街头乱码与车灯喷白烟 | 营造东京漂移霓虹车库与烟雾 | 写 `Japanese neon signs` 或 `headlights cutting beams through tire smoke` | 招牌必出 AI 鬼画符乱码；车灯像排气管一样喷出生硬白烟 | 删文字霓虹招牌改纯建筑灯带与湿地面倒影；不写车灯穿烟雾；锁单车 `There is only one single supercar in this entire image` |
+| **GP-BAD-12** | **画面左右词与解剖左右词混用 → 异瞳/配饰左右大面积反位** | 写 16:9 三分法构图（`right third of the frame` / `left two-thirds`）同时锁异瞳左右 | 在同一篇提示词中既写画面方位（`right third of the frame`、`left two-thirds`），又写角色解剖方位（`her right eye`、`her left eye`），且把金色强光源放在画面左侧（紧邻角色粉右眼） | 连换多个 Seed 甚至人物卡提至 `0.90`，依然大面积出现异瞳左右颠倒错位 | ①**整段禁止用 `left/right of the frame` 描述画面构图**，改用居中偏景深或直接描述背景跨过整个天空；②回归训练集原词 `rose-pink right eye` + `golden-amber left eye`；③**用固定地标同侧绑定**：写明金瞳与她左耳旁的紫色四角星发饰在**同一侧**（`on the same side as the purple four-pointed star hairpin`），粉瞳在**另一侧**（`on the opposite side`） |
+| **GP-BAD-13** | **中降噪局修强翻强色相异瞳 + 高人物权重修脸拉 2.5D** | 用 `Denoise 0.46~0.48` + 差分扩散既把反位异瞳翻正，又在 `starcatgirl 0.70` 下靠 `nicegirls 0.35` 把脸升 2.5D | 高权重 2D 人物卡（`0.70`）压着轻度写实卡（`0.35`），且仅靠中降噪文本指令试图逆转潜空间已成型的粉/金强色相瞳孔（`2026-12-13` 实测证伪） | 脸部 2.5D 质感几乎提不上去，反位异瞳也纹丝不动 | ①**异瞳必须在底图抽卡阶段直接挑对**（如 #1），不指望中降噪纯文本翻瞳；②后续再攻 2.5D 修脸时，人物卡须降至 `0.40~0.45`、写实卡提至 `0.55~0.65` + `Denoise 0.55` 才能打破 2D 锁死 |
+| **GP-BAD-14** | **3D 机位与天空元素打架 → 「高位俯拍」被强行拉成「低机位仰拍」** | 想高位俯拍避嫌，同时又要背景出现高耸尖塔和压满上半天的巨型血月 | 同段既写 `elevated high-angle looking downward`，又写 `colossal towering spires`、`supergiant blood moon dominating upper half of sky` 与 `sole facing camera`（`93bb7205.jpg` 实测） | 模型为了把高塔和上半天巨月塞进画面，直接把相机砸到地面变成仰拍，导致俯拍失效、上下台阶方向反转且超短裙走光 | 写高位俯拍时**严禁出现 `towering` / `upper half of sky` 等仰视词**，必须写死高地平线 + 相机高于头顶 40° 向下俯视，巨月/远景必须写成**压在远方低地平线深渊之上，并倒映在脚下湿石阶里** |
+| **GP-BAD-15** | **叠补丁导致提示词膨胀超 500 词 → `Qwen3-VL` 中段注意力稀释** | 反复加修补句，把单篇英文词堆到 550+ 词 | 不断在旧词上叠加冗长细节导致超过 500 词（`3d85b81d.jpg` 多 Seed 实测） | 夹在中段的猫尾、平行不交叉腿、异瞳等指令被大面积吞掉（多个 Seed 直接没尾巴，偶出尾巴也因 `beside her thigh` 长歪到外侧胯边） | **严控单篇长度在 `220 ~ 320` 词高密度区间**，不重复啰嗦同一部位；猫尾根部必须锚死在**正后方裙摆正中下方（`from the center back beneath the bottom white ruffle hem`）**而非 `beside her thigh` |
+| **GP-BAD-16** | **Uncensored 底模 + 侧坐抱腿 + `zero gap` 否定词 → 仍留大腿下走光三角缝** | 让侧坐抱腿的大小腿紧贴零缝隙避嫌 | 穿厚底鞋/厚堆堆袜侧坐时写 `zero gap beneath her knees`（`001f406f.jpg` 实测） | ①厚底鞋与堆堆袜物理撑开小腿，且 `KreaNoct_V4`（Uncensored 底模）遇到侧坐超短裙+`gap`词会主动保留臀腿下方偷窥三角缝；②手臂插进膝窝更把大小腿撑开 | ①禁写 `zero gap`（`CFG=1.0` 仍会触发 `gap`）；②彻底避嫌应改**微高前 3/4 俯角**让双膝正面挡住胯部，或直接保留 99 分母版，用局修花 5 秒把小三角缝涂成深紫裙摆暗影最省事 |
+| **GP-BAD-17** | **竖图细长腿/脚趾局修被 `InpaintCropImproved` `mask_blend_pixels=32` 稀释成半透明** | 用局修工作流修竖图全身的细长小腿、脚踝与脚趾 | `InpaintCropImproved` 节点保持 `mask_expand_pixels=0` + `mask_blend_pixels=32`（`7b164ed2.jpg` 实测：即使 `Famegrid 0.85 + light 0.42 + Denoise 0.72`，全图变化率仅 `1.30%`！） | ①32px 双向高斯模糊（左 32 + 右 32 = 64px）直接把宽仅 50~80px 的细小腿与脚趾遮罩权重稀释到 `0.3~0.5`；②`InpaintStitchImproved` 贴回原图时按该半透明遮罩做混合，**强行把精修结果冲淡回 60% 旧 2D 腿，同时诱发脚趾重影** | 将 `InpaintCropImproved` 里的 **`mask_expand_pixels` 改为 `12`**、**`mask_blend_pixels` 从 `32` 降为 `8`**（已同步修复至 `Krea2_Local_2.5D_Inpaint.json`），并用满不透明度画笔涂遮罩 |
+| **GP-BAD-18** | **无雨/无水环境修腿误加水珠词凑光泽** | 在干燥/非雨天场景提升腿部肌肤光泽与肉感 | 提示词写 `water droplets` / `raindrops` / `wet skin` / `damp`（`0da29751.jpg` 实测） | 在 `expand=12/blend=8` 满效遮罩下直接挂出满腿水流与大水珠，与干燥的上半身和裙摆严重割裂 | **无雨无水环境严禁出现任何水/雨/湿词**；光泽与肉感一律用**干爽丝滑缎面微光**：`clean dry silky-smooth pale skin with a soft luminous satin sheen, smooth moonlight highlights, and supple plump flesh` |
 
 ---
 
@@ -130,9 +145,10 @@
 
 ## 五、阶段路线（Roadmap）
 
-- **当前阶段（`2026-12-12` 晚起）：已由 2D 主攻期（`C-05`）切入「2.5D 沉浸式电影 / 3A 游戏 CG · 16:9 特写与近景路线（`C-06`）」**。
-  - 现行主力基线为 **`C-06`**（`starcatgirl 0.85` / `AURORAL 0.55~0.65` / `si_(wooupp) 0.10~0.12` / `light 0.22` / `masterpieces 0.35` / `Detailer 0.08` / `NIJISIS Bypass` / `1920×1080`），实现「2D 精致通透脸 + 2.5D 电影 CG 身体/服装/环境」分区渲染。
-  - 若需进一步测试新接入的 `Famegrid-Standard-Krea-2`（槽位 `#17`）与 `nicegirls_krea2`（槽位 `#18`），继续保持 `NIJISIS`/`si_(wooupp)` `Bypass`，按 `0.20 → 0.35 → 0.50` 固定同 Seed 阶梯对比。
+- **当前阶段（`2026-12-13` 定调）：「2D 精致人物 × 高度真实 3A 电影大场景」强对比路线（`C-06` 主图 + 按需 `L-02` 单修裸足）**。
+  - **常规大场景流水线**：主图用 **`C-06`**（`starcatgirl 0.85` / `AURORAL 0.55~0.65` / `si_(wooupp) 0.10~0.12` / `light 0.22` / `masterpieces 0.35` / `Detailer 0.08` / `NIJISIS Bypass` / `1920×1080`），保留 **2D 精致猫娘五官与高饱和粉金异瞳**，与高度写实的电影场景/超跑/宇宙环境形成高级视觉反差，**常规大场景不再修脸**。
+  - **裸足专项精修**：仅当画面中出现**裸足 / 长腿展示**时，单独对腿脚跑已定案的 **`L-02`**（`Famegrid 0.75~0.80` + `nicegirls 0.25~0.30` + `light 0.35` + `starcatgirl 0.15/Bypass` + `Detailer Bypass/0.05` + `Steps 18 / Denoise 0.60`）。
+  - **修脸 A/B 诊断结论（`2026-12-13`）**：固定同 Seed 对比确认 **`Famegrid 0.55` > `nicegirls 0.65`**（`Famegrid` 能真正把 2D 脸质感拉上来，但会明显稀释粉金异瞳色相）；因此纯脸部精修转入挂起项 `T-03`，待日后专门做大脸特写时再攻（重点攻**瞳孔宝石质感**）。
 - **为什么之前 `C-05` 偏 2D（保留作 2D 参考）**：
   - `si_(wooupp)` 与 `NIJISIS` 全程 `Bypass`；
   - `AURORAL` 白昼只给 `0.50`；
@@ -149,6 +165,7 @@
 | :-: | :--- | :--- | :--- |
 | **T-01** | **嫌弃脸五要素**（皱鼻＋高低眉＋同侧低眉压睑＋嘴角上挑＋俯视） | `CHAR-OK-04` v3 已写好，两轮未成立（先后跑成发怒 / 咧嘴笑） | 换 3D 或半写实底模、或新 LoRA 到位后再试；也适合单独做表情 A/B |
 | **T-02** | **行走时前脚承重姿势**（脚背朝向 / 踮脚 / 折趾） | `CHAR-BAD-16` 已定位到「缺脚背朝向描述」，替代方案是**前脚悬空、后脚单承重** | 下次拍动态走姿时直接用悬空方案；真要攻承重脚再单独测 |
+| **T-03** | **纯大脸特写 2.5D 皮肤 + 瞳孔宝石质感** | **✅ 已结案（`2026-12-13`）** | 经修好 `InpaintCropImproved` (`expand=8/blend=8`) + `DifferentialDiffusion 0.35` 后，**`F-02`（`starcatgirl 0.68` + `Famegrid 0.30` + `nicegirls 0.18` + `AURORAL 0.65~0.75` + `light 0.35` + `Detailer 0.14` + `Denoise 0.42~0.44`）** 在大场景小脸与大脸特写均一次毕业，既出微写实立体肤质又出爆闪宝石瞳孔光泽且零洗瞳 |
 
 ---
 

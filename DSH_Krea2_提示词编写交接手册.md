@@ -87,9 +87,9 @@ starcatgirl, [体型发色猫耳星饰加固] + [鲜明粉金异瞳死锁]. [景
   ```text
   Wearing her star_outfit, a deep purple and white starry halter crop top with four-pointed star ornaments, detached off-shoulder wide ruffled bell sleeves, and a layered purple pleated miniskirt with white frills, gold chains, and dangling star pendants.
   ```
-- **【腿脚模式 B：原设厚底鞋 + 纯白棉质护腿袜 + 仅右大腿纱环（`CHAR-OK-05` 定案版）】**（穿鞋袜时用，全段严禁出现 `socks`/`chiffon`/`ruffle` 修饰袜子，且严禁出现 `ankle`）：
+- **【腿脚模式 B：原设厚底鞋 + 双层袜（内深紫 + 外纯白棉质护腿袜）+ 仅右大腿纱环（`CHAR-OK-05` 双层袜定案版）】**（穿鞋袜时用，严禁对白袜使用 `chiffon`/`ruffle`，且全段严禁出现 `ankle`）：
   ```text
-  Wearing exactly one light blue-violet semi-sheer pleated chiffon ruffle garter cinched with a thin dark blue-violet ribbon only on her right mid-thigh (while her left thigh is smooth bare creamy skin), thick plain white ribbed cotton leg warmers bunched around her lower legs in matte yarn with dark purple cuffs at the top and tiny star charms, and chunky dark purple-and-black platform shoes with iridescent glowing purple-blue soles.
+  Wearing exactly one light blue-violet semi-sheer pleated chiffon ruffle garter cinched with a thin dark blue-violet ribbon only on her right mid-thigh (while her left thigh is smooth bare creamy skin), layered double-layer socks on both lower legs consisting of snug dark purple inner crew socks peeking cleanly above thick bunched pure neutral white ribbed cotton outer leg warmers in matte yarn with tiny star charms, and chunky dark purple-and-black platform shoes with iridescent glowing purple-blue soles.
   ```
 - **【防第三只手双臂指派词块（`CHAR-OK-06`）】**（按实际动作替换落点）：
   ```text
@@ -121,8 +121,11 @@ starcatgirl, [体型发色猫耳星饰加固] + [鲜明粉金异瞳死锁]. [景
 | **`C-01` 极光夜空/黄昏保脸柔足** | `0.75 ~ 0.80` | `0.65 ~ 0.75` | `0.20 ~ 0.25` | `0.35` | `0.10 ~ 0.12` | `Bypass` (或 `wooupp 0.15`) | 2D期 `Bypass` | 竖屏 `1152×1728` |
 | **`C-02` / `C-04` 白昼室内逆光光斑** | `0.75 ~ 0.80` | **`0.35 ~ 0.50`** | `0.20 ~ 0.25` | `0.35` | `0.10 ~ 0.12` | `Bypass` | 2D期 `Bypass` | 竖屏 `1152×1728` |
 | **`C-05` 雨夜街头 / 裸足或打伞湿身** | `0.80` | `0.70` | **`0.30`** | `0.35` | `0.10 ~ 0.12` | `Bypass` | 2D期 `Bypass` | 竖屏 `1152×1728` |
-| **`C-06` 16:9 2.5D 电影 CG 近景防油发（当前新主力）** | **`0.85`** | `0.55 ~ 0.65` *(暖金/白车 `0.50~0.55`)* | **`0.22`** | `0.35` | **`0.08`** | `NIJISIS Bypass` / `wooupp 0.10~0.12` | 待试权时 `Ctrl+B` | **横屏 `1920×1080`** *(测 Seed `1600×900`)* |
-| **新卡 2.5D 阶梯试权（待启动）** | `0.75 ~ 0.80` | `0.65 ~ 0.80` | `0.25` | `0.35` | `0.08 ~ 0.10` | **`Bypass`** | 单卡 `0.20 → 0.35 → 0.50` 同 Seed 对比 | 按构图选竖/横 |
+| **`C-06` 16:9 2.5D 电影 CG 近景防油发（当前全图主力）** | **`0.85`** | `0.55 ~ 0.65` *(暖金/白车 `0.50~0.55`)* | **`0.22`** | `0.35` | **`0.08`** | `NIJISIS Bypass` / `wooupp 0.10~0.12` | 待试权时 `Ctrl+B` | **横屏 `1920×1080`** *(测 Seed `1600×900`)* |
+| **`L-02` 局部修腿/修脚终定案主力（用户拍板 ✅）** | **`Bypass`** | **`1.00`** | **`0.40`** | **`Bypass`** | **`0.08`** | `NIJISIS` / `wooupp` 全 `Bypass` | **`Famegrid 0.83` + `nicegirls 0.30`** | `expand=12/blend=8` + **`DifferentialDiffusion 0.35`** + 干爽光泽肉感词（无雨禁加水） |
+| **`F-02` 局部修脸终定案主力（大场景微写实+宝石瞳 ✅）** | **`0.68`** | **`0.65 ~ 0.75`** *(白昼 `0.50`)* | **`0.35`** | **`0.25`** | **`0.14`** | `NIJISIS` / `wooupp` 全 `Bypass` | **`Famegrid 0.30` + `nicegirls 0.18`** | 小脸 `expand=6/blend=6` + **`DifferentialDiffusion 0.35`** + **`Steps 18 / Denoise 0.42~0.44`** |
+| **`F-03` 局部修脸·暗黑/赛博自发光宝石眼（新突破 ✅）** | **`0.72`** | **`0.90 ~ 0.95`** | **`0.75 ~ 1.00`** *(实测 `1.00` 极妙)* | **`0.25`** | **`0.14`** | `NIJISIS` / `wooupp` 全 `Bypass` | **`Famegrid 0.22` + `nicegirls 0.15`** | 小脸 `expand=6/blend=6` + **`DifferentialDiffusion 0.35`** + **`Steps 18 / Denoise 0.54~0.56`** + `GP-OK-11` |
+| **新卡 2.5D 阶梯试权（全图待测）** | `0.75 ~ 0.80` | `0.65 ~ 0.80` | `0.25` | `0.35` | `0.08 ~ 0.10` | **`Bypass`** | 单卡 `0.20 → 0.35 → 0.50` 同 Seed 对比 | 按构图选竖/横 |
 
 > **注**：Round 02 已证实 `000000600` 步并未过拟合（Round 01 的木脸与洗色系 `si_(wooupp)=0.40` + `AURORAL=1.00` 所致），当前日常主力稳定使用 `_000000600`（`0.75 ~ 0.85`）。
 
