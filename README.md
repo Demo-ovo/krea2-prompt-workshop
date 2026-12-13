@@ -12,7 +12,7 @@ ComfyUI **Krea 2**（`KreaNoct_V4` + `Qwen3-VL`，`CFG 1.0`）多 LoRA 出图项
 
 - [`DSH_Krea2_提示词编写交接手册.md`](DSH_Krea2_提示词编写交接手册.md) —— 7 条铁律 + 词块库 + 参数速查
 - [`lora_memory/00_全局总览与多LoRA叠挂矩阵.md`](lora_memory/00_全局总览与多LoRA叠挂矩阵.md) —— 套餐配方、全局红黑榜
-- [`lora_memory/characters/starcatgirl_星夜猫娘.md`](lora_memory/characters/starcatgirl_星夜猫娘.md) —— 角色锚点与 25 条实战正反例
+- [`lora_memory/characters/starcatgirl_星夜猫娘.md`](lora_memory/characters/starcatgirl_星夜猫娘.md) —— 角色锚点与 28 条实战正反例（含 `C-06` 电影 CG 系列）
 
 ## 这套东西怎么长出来的
 
@@ -35,4 +35,4 @@ ComfyUI **Krea 2**（`KreaNoct_V4` + `Qwen3-VL`，`CFG 1.0`）多 LoRA 出图项
 
 - 本仓库只含**文本资产**（提示词、参数、经验），不含模型文件与成图。
 - 角色「星夜猫娘」为原创设定，LoRA 文件不随仓库分发。
-- 快照时间：2026-12-12。
+- 快照时间：2026-12-13（已同步 `C-06` 2.5D 电影 CG 路线及 `Famegrid`/`nicegirls` 分支）。

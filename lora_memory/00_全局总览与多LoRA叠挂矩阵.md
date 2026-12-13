@@ -24,7 +24,9 @@
 | **画风 1（插画/半写实）** | `NIJISIS_krea2_V_2.safetensors` | `0.45` | `0.00 (Bypass) ~ 0.25` ⚠️ | [NIJISIS_krea2_V_2.md](./styles/NIJISIS_krea2_V_2.md) |
 | **画风 2（美术质感）** | `si_(wooupp)_000001000.safetensors` | `0.40` | `0.00 (Bypass) ~ 0.25` ⚠️ | [si_wooupp_000001000.md](./styles/si_wooupp_000001000.md) |
 | **通用构图与画质** | `krea2-masterpieces-v51.safetensors` | `0.40` | `0.30 ~ 0.40` | [krea2-masterpieces-v51.md](./styles/krea2-masterpieces-v51.md) |
-| **纹理与细节锐化** | `Detailer-KREA2.safetensors` | `0.20` | `0.15 ~ 0.20` | [Detailer-KREA2.md](./styles/Detailer-KREA2.md) |
+| **纹理与细节锐化** | `Detailer-KREA2.safetensors` | `0.20` | `0.10 ~ 0.15` | [Detailer-KREA2.md](./styles/Detailer-KREA2.md) |
+| **2.5D 写实光影体积 1** | `Famegrid-Standard-Krea-2.safetensors` | `0.70` | `0.00 (Bypass) ~ 0.35` *(2.5D 试权)* | [Famegrid-Standard-Krea-2.md](./styles/Famegrid-Standard-Krea-2.md) |
+| **2.5D 美颜肤质写实 2** | `nicegirls_krea2.safetensors` | `0.60` | `0.00 (Bypass) ~ 0.35` *(2.5D 试权)* | [nicegirls_krea2.md](./styles/nicegirls_krea2.md) |
 | *(新增画风模板)* | *(下新画风/光影卡时复制此模板)* | — | — | [_新画风或功能LoRA分支模板.md](./styles/_新画风或功能LoRA分支模板.md) |
 
 ---
@@ -57,6 +59,14 @@
 | **C-02** | **明亮室内私服 / 裸足日常光影版** | `0.75 ~ 0.80` | `0.35 ~ 0.50` | `0.20 ~ 0.25` | `0.35` | `0.10 ~ 0.12` | `Bypass` | `Bypass` | 降低极光夜色干扰，保持肤色冷白清透与自然日光 |
 | **C-03** | **作者原版全开厚涂风（偏写实/半厚涂实验）** | `0.90` | `1.00` | `0.25` | `0.40` | `0.20` | `0.45` | `0.40` | 仅在想刻意测试画风强转写实/韩系厚涂时使用 |
 | **C-05** | **雨夜街头 / 户外裸足湿身（2D 主攻期主力）** | `0.80` | `0.70` | `0.30` | `0.35` | `0.12` | `Bypass` | `Bypass` | `2026-12-12` 蹲姿 / 站姿回眸 / 雨中漫步三张连测通过。**固定词块**：`barefoot` ×2（腿脚段开头 + 环句前）＋ `CHAR-OK-03` 环句 ＋ `CHAR-OK-07` 湿身水滴句 ＋ 手部指派。画布 `1152×1728`，脚背出筋骨线时 `Detailer` 降 `0.10`。**姿势池已验**：蹲（并腿/托腮）／走（雨中漫步，前脚建议悬空）／站（双手各有着落＋透明伞） |
+| **C-06** | **16:9 2.5D 电影 CG 近景防油发档（当前新主力）** | **`0.85`** | `0.55 ~ 0.65` *(暖金/白车降 `0.50~0.55`)* | **`0.22`** | `0.35` | **`0.08`** | `Bypass` | **`0.10 ~ 0.12`** *(油发/骨足即 `Bypass`)* | `2026-12-12` 电影 CG 路线定案（`1920×1080`，测 Seed 可 `1600×900`）：人物提 `0.85` 锁 2D 脸与粉金异瞳，`light` 撤 `0.22` + `Detailer` 压 `0.08` 治油发与骨感裸足，`si_(wooupp)` 严格 `<=0.12`（`>=0.20` 洗异瞳） |
+
+### 🔧 多肢体排查权重优先级（`2026-12-12` 定案）
+单张偶发直接换 Seed；若连续多个 Seed 出现多手多腿，按以下顺序降权排查：
+1. 优先下调辅助氛围/画质卡降总权重冲突：**`AURORAL 1.1`（`0.55~0.60`）**、**`masterpieces`（`0.20~0.25`）**；
+2. 其次微降人物卡：**`starcatgirl`（`0.70~0.75`）**，减少原皮分离大袖套附近多长手；
+3. 保持 **`Detailer` 在 `0.08~0.10`**；若开启了 `NIJISIS` / `si_(wooupp)` 则最优先降权或 `Bypass`；
+4. 若同一位置反复多肢体，优先按 `CHAR-OK-06` 在提示词中把每只手与每条腿落点写死。
 
 ---
 
@@ -67,6 +77,12 @@
 | :-: | :--- | :--- | :--- | :--- |
 | **GP-OK-01** | 不对称配饰·**正向数量锚定** | 让单侧配饰绝不长出对侧 | `exactly one pale blue-violet [...] ruffle garter [...] wraps only her right mid-thigh [...], while her left thigh is smooth bare creamy skin. [...] exactly one soft ruffle cuff [...] on her left ankle, while her right ankle and calf are smooth bare creamy skin all the way down. There is only one ankle cuff in this entire image.` | **`2026-12-12` 实测命中**：在最易对称的 `starcatgirl`「裸足双环」先验上一次成功；`matching` / 同名 `ring` / 否定句 `no ring` 三坑全避（详见 `GP-BAD-03`）。与人物、画风无关，跨角色通用 |
 | **GP-OK-02** | 非对称表情·**左右绑定句** | 让高低眉/大小眼与嘴角朝向**互相对应**，而不是各画各的 | `her right mouth corner pulled up in a lopsided sneer [...] and on that same side her right eyebrow is pulled low while her right upper eyelid presses down slightly [...] on the opposite side her left eyebrow arches high and her left eye stays wider` | *待实测*。核心句式 `on that same side ... ; on the opposite side ...`——**左右对应必须在同一句里绑定**，分句写会被模型随机分配。适用于嫌弃、坏笑、单侧挑眉等所有非对称表情 |
+| **GP-OK-03** | **2D 脸 + 2.5D 身体/环境分区法** | 兼顾二次元精致脸与 3A 电影 CG 体积质感 | 面部写 `clean 2D anime facial features, crisp delicate anime linework, smooth soft anime skin`（禁 `subsurface skin shading`/`lifelike`）；身体服装环境写 `rich 2.5D painterly volumetric shading` | `2026-12-12` `C-06` 实测成立；极致分离可在底图后接 `FaceDetailer`（关 `si_(wooupp)`、留人物 `0.85`、`denoise 0.25~0.35`） |
+| **GP-OK-04** | **强环境光防洗瞳法则** | 霓虹/日落/黄金树强光下保住异瞳高对比 | 强彩色光**只打背景与外轮廓逆光（`rim lighting`）**；脸部写 `clean soft neutral light` 或 `soft moody cool shadows`；瞳孔只留纯净底色 + `crisp white catchlights` | `2026-12-12` 《银翼杀手 2049》《艾尔登法环》《速 5》多轮实测成立 |
+| **GP-OK-05** | **2.5D 顺滑防油发词块** | 近景彻底防打油结块与杂乱炸丝 | `styled in calm neat smooth large waves draped tidily over her shoulders and smoothly down her back, clean cohesive hair locks with tidy contours, minimal stray strands, and a soft matte-satin hair texture`，逆光限定 `along only the smooth outer silhouette of her hair` | `2026-12-12` `00013_`/`00027_`/`00041_` 毕业级实测，近景优先替代 `CHAR-BAD-17` 碎发词 |
+| **GP-OK-06** | **丝滑黑洞吸积盘** | 太空巨物去油腻火云感 | `razor-clean pure pitch-black spherical void encircled by silky, smooth, ethereal laminar bands of luminous pale-gold and warm amber-cream light, with thin razor-sharp concentric gravitational lensing photon arcs` | `2026-12-12` 《星际穿越》`00022_`/`00027_` 实测治愈油腻火云 |
+| **GP-OK-07** | **单车极简车库净化** | 防杂车、主角车分裂与乱码灯牌 | `There is only one single sports car/supercar in this entire image` + 删除文字霓虹招牌改用纯建筑灯带与湿地面倒影 | `2026-12-12` 《速 3》《速 5》实测有效 |
+| **GP-OK-08** | **16:9 横屏全裸足大脸 & 贴窗看巨物几何** | 横屏兼顾大脸+裸足 / 贴窗巨物不穿帮 | 横屏全裸足用**横向斜倚/侧坐引擎盖**替代直立全身；贴窗看巨物用**水平机位纯侧脸贴窗**（要双异瞳则改自然回眸，不强求二者兼得） | `2026-12-12` 《星际穿越 `00027_`》与《速 5 `00041_`》定案 |
 
 ### ❌ 全局实测翻车的通用黑名单（跨人物禁写）
 | 编号 | 类别 | 想表达的意图 | ❌ 翻车写法 | 💥 翻车现象 | ✅ 正确替代写法 |
@@ -78,6 +94,10 @@
 | **GP-BAD-05** | 画幅 × 微表情密度 | 在全身横构图里要「精确的嫌弃脸」 | 在 `2560×1440` 全身图里写五段式面部肌肉描写 | 脸只占画面 **6~8%（约 150px）**，高低眉/大小眼/上齿全糊，出来是一张平脸 | 微表情必须配**胸像/近景**（`1152×1152`、`1024×1280` 或半身构图）；全身图只用来验姿势/服装/光影/腿脚。**一图只验一个变量** |
 | **GP-BAD-06** | 机位词写空 | 想要低机位仰拍的压迫感 | 只写 `tight bust close-up` + `camera at the height of her belly` | 模型把**景别裁成肩部以上、机位拉回平视**，压迫感全无；`low angle` 单独出现几乎无效 | 三个条件必须同时写死：①**入画范围**（`framing her from the waist up`）②**镜头高度**（`the camera sits level with her chest`）③**仰角方向**（`tilted upward so she looms over the lens`）。景别词不能只给 `close-up` |
 | **GP-BAD-07** | 手/臂数量失控（第三只手） | 背面、大动作、或穿分离式袖套的构图 | 只描述服装与姿势，**从不交代双手在做什么** | 画面里多出一只无归属的手或半条手臂，常出现在背后/腰侧；分离袖套会被当成独立肢体 | **给每只手指派具体动作** + 数量锚定：`her left hand rests on the rail, her right hand holds her skirt beside her hip, both of her arms clearly visible, exactly two arms`；分离袖套另写 `the detached sleeves hang beside her arms` |
+| **GP-BAD-08** | 2.5D 近景碎发叠加风吹 | 想要灵动飘逸发丝 | 将 `fine airy locks / wispy ends` 与 `windswept / windblown` 叠用 | 必炸成杂乱碎毛，并诱发头发打油结块 | 改用 `GP-OK-05` 顺滑大波浪 + `clean cohesive hair locks with tidy contours, minimal stray strands` |
+| **GP-BAD-09** | 强彩色主光直照面部 / 瞳孔彩色反光 | 霓虹或日落氛围里强调瞳孔反光 | 瞳孔写彩色霓虹反光，或让粉红/橙红强光直照面部 | 把暖金左瞳或玫瑰粉右瞳染偏同化，异瞳不分明 | 强色光仅作背景与 `rim lighting`，面部用 `clean soft neutral light` 或 `soft moody cool shadows`，瞳孔只留 `crisp white catchlights`（`GP-OK-04`） |
+| **GP-BAD-10** | 太空黑洞吸积盘油腻化 | 写黑洞金色吸积盘 | 使用 `molten-gold` / `fiery` 形容吸积盘 | 渲染成油腻粘稠的熔岩火云，失真且塑料感重 | 改用 `GP-OK-06`（`silky, smooth, ethereal laminar bands of luminous pale-gold and warm amber-cream light`） |
+| **GP-BAD-11** | 车库/街头乱码与车灯喷白烟 | 营造东京漂移霓虹车库与烟雾 | 写 `Japanese neon signs` 或 `headlights cutting beams through tire smoke` | 招牌必出 AI 鬼画符乱码；车灯像排气管一样喷出生硬白烟 | 删文字霓虹招牌改纯建筑灯带与湿地面倒影；不写车灯穿烟雾；锁单车 `There is only one single supercar in this entire image` |
 
 ---
 
@@ -110,8 +130,10 @@
 
 ## 五、阶段路线（Roadmap）
 
-- **当前阶段（`2026-12` 起）：以 2D 为主攻**。用户判断「成图尚可，但整体偏 2D」——先连续产出若干组稳定的 2D 图，把**构图 / 光影 / 姿势 / 表情**四类模板跑顺，不为立体感反复折腾权重。
-- **为什么现在偏 2D（已知旋钮，别乱拧）**：
+- **当前阶段（`2026-12-12` 晚起）：已由 2D 主攻期（`C-05`）切入「2.5D 沉浸式电影 / 3A 游戏 CG · 16:9 特写与近景路线（`C-06`）」**。
+  - 现行主力基线为 **`C-06`**（`starcatgirl 0.85` / `AURORAL 0.55~0.65` / `si_(wooupp) 0.10~0.12` / `light 0.22` / `masterpieces 0.35` / `Detailer 0.08` / `NIJISIS Bypass` / `1920×1080`），实现「2D 精致通透脸 + 2.5D 电影 CG 身体/服装/环境」分区渲染。
+  - 若需进一步测试新接入的 `Famegrid-Standard-Krea-2`（槽位 `#17`）与 `nicegirls_krea2`（槽位 `#18`），继续保持 `NIJISIS`/`si_(wooupp)` `Bypass`，按 `0.20 → 0.35 → 0.50` 固定同 Seed 阶梯对比。
+- **为什么之前 `C-05` 偏 2D（保留作 2D 参考）**：
   - `si_(wooupp)` 与 `NIJISIS` 全程 `Bypass`；
   - `AURORAL` 白昼只给 `0.50`；
   - 没有任何厚涂/半写实画风卡介入 → 画面干净通透，但皮肤缺笔触层次、体积感偏平。
