@@ -4,6 +4,9 @@ ComfyUI **Krea 2**（`KreaNoct_V4` + `Qwen3-VL`，`CFG 1.0`）多 LoRA 出图项
 
 不是空泛教程，是**实测踩坑记录**：哪个词会翻车、哪个权重会洗掉异瞳、哪种姿势会多长一只手、怎么局部精修裸足不带水珠不花影。
 
+> [!TIP]
+> **✨ 欢迎返图交流**：如果有做出好的作品，可以 **@一下作者（@Demo-ovo）** 或带上相关标签，让作者去欣赏一下 😉
+
 ---
 
 ## 📦 模型与工作流下载（Releases）
@@ -61,3 +64,11 @@ ComfyUI **Krea 2**（`KreaNoct_V4` + `Qwen3-VL`，`CFG 1.0`）多 LoRA 出图项
 
 - Git 仓库本体仅保存轻量的**文本记忆库与文档**，大体积 LoRA 权重与工作流统一通过 **[GitHub Releases](https://github.com/Demo-ovo/krea2-prompt-workshop/releases)** 分发。
 - 最近同步：2026-12-18（已发布 `v1.0-starcatgirl-lora` Releases，同步 `L-02b` 正面亮腿柔光防油版与 `GP-BAD-19`/`GP-BAD-20` 三步单点换环法）。
+
+---
+
+## 📄 开源协议（License）
+
+- 本仓库的提示词记忆库文档、Agent 规则与 ComfyUI 工作流基于 **[MIT License](LICENSE)** 开源，欢迎自由学习、修改、二次分发与适配你自己的角色 LoRA。
+- Releases 中附带的原创角色 **星夜猫娘（`starcatgirl`）LoRA** 权重欢迎免费用于个人学习、非商业创作与作品展示（请勿直接倒卖模型文件本身）；做出好作品记得 **@作者（@Demo-ovo）** 一起欣赏 😉
+
